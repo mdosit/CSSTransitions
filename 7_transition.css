@@ -1,0 +1,123 @@
+header {
+    position: fixed;
+    top: 0;
+    left: 10%;
+    width: 90%;
+    background-color: red;
+    text-align: center;
+    font-size: 3em;
+}
+
+
+h1 {
+    padding-top: 10%;
+    font-size: 4em;
+    text-align: center;
+    
+}
+
+#jumpMenu {
+    display: none;
+    list-style: none;
+    text-align: center;
+    
+    margin: 0;
+    padding: 0;
+}
+#recentArticles {
+    margin: 0;
+    width: 100%;
+}
+
+#recentArticles:hover {
+    background-color: goldenrod;
+}
+
+#recentArticles:hover + #jumpMenu {
+    margin: 0;
+    background-color: goldenrod;
+    display: block;
+}
+
+#jumpMenu:hover {
+    margin: 0;
+    display: block;
+    background-color: goldenrod;
+}
+
+#jumpMenu li a {
+    display: block;
+    height: 3em;
+    font-size: 1.5em;
+    align-content: center;
+}
+
+#jumpMenu a:hover {
+    background-color: blue;
+    color: white;
+}
+
+#menuItems {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 10%;
+    height: 100%;
+    background-color: black;
+}
+
+#menuItems button {
+    color: white;
+    background-color: blue;
+    height: 5em;
+    width: 100%;
+}
+
+#container {
+    padding-left: 15%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+}
+
+#container article {
+    color: grey;
+    width: 300px;
+    transition-duration: 2s;
+}
+#container article:hover {
+    transition-duration: 2s;
+    font-size: 1.5em;
+    color: black;
+}
+article p:nth-child(2)::first-letter {
+        font-size: 36px;
+        font-family: "Times New Roman";
+}
+
+#container article p a::after {
+    content:"";
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/1280px-External.svg.png");
+    background-size: contain;
+}
+
+#thanks {
+    position: fixed;
+    background: lightblue;
+    border: 0.05em solid black;
+    font-size: 4em;
+    bottom: 0%;
+    right: 0%;
+}
+
+footer {
+    padding: 1em;
+    text-align: center;
+}
